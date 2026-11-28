@@ -1,26 +1,5 @@
 [
   {
-    "date": "2026-11-21",
-    "google": [],
-    "reddit": [],
-    "hackernews": [
-      "[2756pts] Levent Alp\u00f6ge claims proof of the Generalized Riemann Hypothesis [pdf]",
-      "[121pts] ClawDOS \u2013 An AI coding agent for DOS",
-      "[93pts] Surprisingly Adorable Insect Portraits",
-      "[304pts] NINLIVE: The Nine Inch Nails live archive",
-      "[443pts] Language Models Can Rewrite Their Own Weights",
-      "[400pts] Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic\u2019s second day",
-      "[133pts] Why the Airbus A321XLR often gets stuck climbing for first few hours of flight"
-    ],
-    "github": [
-      "\u2b50265,128 NousResearch/hermes-agent \u2014 The agent that grows with you",
-      "\u2b50205,818 firecrawl/firecrawl \u2014 Knowledge infrastructure to make your agents smarter. Search, scrape and access ",
-      "\u2b50188,123 Significant-Gravitas/AutoGPT \u2014 AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our",
-      "\u2b50178,142 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
-      "\u2b50161,615 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
-    ]
-  },
-  {
     "date": "2026-11-22",
     "google": [],
     "reddit": [],
@@ -134,6 +113,26 @@
       "\u2b50188,210 Significant-Gravitas/AutoGPT \u2014 AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our",
       "\u2b50178,685 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
       "\u2b50162,018 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "google": [],
+    "reddit": [],
+    "hackernews": [
+      "[334pts] Claude Code sabotage: preliminary benchmarking",
+      "[90pts] GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "[222pts] Loom seamlessly combines weaving, knitting and braiding",
+      "[510pts] Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "[490pts] GPT 6.2 Astra Solves a Historical Mystery",
+      "[115pts] Build your own amp modeler: $78 DIY pedal kit from TONE3000"
+    ],
+    "github": [
+      "\u2b50266,703 NousResearch/hermes-agent \u2014 The agent that grows with you",
+      "\u2b50212,075 firecrawl/firecrawl \u2014 Knowledge infrastructure to make your agents smarter. Search, scrape and access ",
+      "\u2b50188,207 Significant-Gravitas/AutoGPT \u2014 AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our",
+      "\u2b50178,754 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
+      "\u2b50162,047 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
     ]
   }
 ]
