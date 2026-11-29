@@ -1,24 +1,5 @@
 [
   {
-    "date": "2026-11-22",
-    "google": [],
-    "reddit": [],
-    "hackernews": [
-      "[1171pts] Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'",
-      "[325pts] 87% of the Anthropic power will come from gas and 11% from coal in 2028",
-      "[101pts] The Mythology of Conscious AI",
-      "[116pts] Pandex \u2013 Official European Law for AI Agents, over MCP",
-      "[284pts] LLMs can read and write executables byte by byte from a hex dump"
-    ],
-    "github": [
-      "\u2b50265,335 NousResearch/hermes-agent \u2014 The agent that grows with you",
-      "\u2b50206,691 firecrawl/firecrawl \u2014 Knowledge infrastructure to make your agents smarter. Search, scrape and access ",
-      "\u2b50188,134 Significant-Gravitas/AutoGPT \u2014 AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our",
-      "\u2b50178,250 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
-      "\u2b50161,675 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
-    ]
-  },
-  {
     "date": "2026-11-23",
     "google": [],
     "reddit": [],
@@ -133,6 +114,26 @@
       "\u2b50188,207 Significant-Gravitas/AutoGPT \u2014 AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our",
       "\u2b50178,754 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
       "\u2b50162,047 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "google": [],
+    "reddit": [],
+    "hackernews": [
+      "[264pts] Google account banned due to Gemini usage",
+      "[113pts] Get a Cable Modem Go to Jail (1999)",
+      "[182pts] Optimizing Rustc's next trait solver",
+      "[518pts] Gmail \"Send as\" ends January 2027",
+      "[356pts] 'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "[949pts] Silently degrading the model's capabilities is sabotage"
+    ],
+    "github": [
+      "\u2b50266,943 NousResearch/hermes-agent \u2014 The agent that grows with you",
+      "\u2b50212,708 firecrawl/firecrawl \u2014 Knowledge infrastructure to make your agents smarter. Search, scrape and access ",
+      "\u2b50188,221 Significant-Gravitas/AutoGPT \u2014 AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our",
+      "\u2b50178,851 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
+      "\u2b50162,107 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
     ]
   }
 ]
