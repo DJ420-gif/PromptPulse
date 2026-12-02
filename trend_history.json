@@ -1,23 +1,5 @@
 [
   {
-    "date": "2026-11-24",
-    "google": [],
-    "reddit": [],
-    "hackernews": [
-      "[142pts] Cyberattack campaign compromising Check Point servers across 22 organizations",
-      "[83pts] Top MIT Physicist: Anthropic Staff Openly Talk About 'Taking over the World'",
-      "[676pts] LLM agents work for their parent companies, not for you",
-      "[250pts] Tidal bans AI-generated music"
-    ],
-    "github": [
-      "\u2b50265,854 NousResearch/hermes-agent \u2014 The agent that grows with you",
-      "\u2b50208,701 firecrawl/firecrawl \u2014 Knowledge infrastructure to make your agents smarter. Search, scrape and access ",
-      "\u2b50188,164 Significant-Gravitas/AutoGPT \u2014 AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our",
-      "\u2b50178,404 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
-      "\u2b50161,839 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
-    ]
-  },
-  {
     "date": "2026-11-25",
     "google": [],
     "reddit": [],
@@ -136,6 +118,28 @@
       "\u2b50188,232 Significant-Gravitas/AutoGPT \u2014 AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our",
       "\u2b50178,957 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
       "\u2b50162,170 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "google": [],
+    "reddit": [],
+    "hackernews": [
+      "[1114pts] Amazon Ergo: A fast, cost-effective open-weights model",
+      "[117pts] Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "[91pts] Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "[90pts] Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "[349pts] Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "[130pts] TCP/IP over the air with LinHT",
+      "[612pts] Michael Caine has died",
+      "[209pts] Cause of FAA systems failure that grounded flights identified, L3Harris says"
+    ],
+    "github": [
+      "\u2b50267,556 NousResearch/hermes-agent \u2014 The agent that grows with you",
+      "\u2b50214,641 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
+      "\u2b50188,250 Significant-Gravitas/AutoGPT \u2014 AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our",
+      "\u2b50179,059 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
+      "\u2b50162,260 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
     ]
   }
 ]
