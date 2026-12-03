@@ -1,28 +1,5 @@
 [
   {
-    "date": "2026-11-25",
-    "google": [],
-    "reddit": [],
-    "hackernews": [
-      "[390pts] Models Can Communicate via Inference Servers Despite Being Sandboxed",
-      "[278pts] Show HN: Old Nvidia and ATI tech demos, running again in the browser",
-      "[140pts] Getting old Java phones online again",
-      "[513pts] Ternary Bonsai 2.5 27B",
-      "[364pts] PenGPT: A Generative Transformer for Handwriting and Sketches",
-      "[194pts] Taking over US Treasury subdomains for $3 each",
-      "[202pts] Marginalia Search, Money, C++, Rust, AI, Stuff",
-      "[339pts] GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "[111pts] When in Doubt, Flail About"
-    ],
-    "github": [
-      "\u2b50266,056 NousResearch/hermes-agent \u2014 The agent that grows with you",
-      "\u2b50209,770 firecrawl/firecrawl \u2014 Knowledge infrastructure to make your agents smarter. Search, scrape and access ",
-      "\u2b50188,186 Significant-Gravitas/AutoGPT \u2014 AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our",
-      "\u2b50178,507 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
-      "\u2b50161,893 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
-    ]
-  },
-  {
     "date": "2026-11-26",
     "google": [],
     "reddit": [],
@@ -140,6 +117,24 @@
       "\u2b50188,250 Significant-Gravitas/AutoGPT \u2014 AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our",
       "\u2b50179,059 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
       "\u2b50162,260 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "google": [],
+    "reddit": [],
+    "hackernews": [
+      "[731pts] Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "[704pts] Anthropic and OpenAI should release their secret internal models",
+      "[192pts] B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+      "[152pts] AI adoption is an org design problem"
+    ],
+    "github": [
+      "\u2b50267,893 NousResearch/hermes-agent \u2014 The agent that grows with you",
+      "\u2b50215,721 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
+      "\u2b50188,254 Significant-Gravitas/AutoGPT \u2014 AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our",
+      "\u2b50179,157 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
+      "\u2b50162,342 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
     ]
   }
 ]
