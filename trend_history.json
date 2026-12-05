@@ -1,26 +1,5 @@
 [
   {
-    "date": "2026-11-27",
-    "google": [],
-    "reddit": [],
-    "hackernews": [
-      "[543pts] The group chat where your AI talks behind your back",
-      "[954pts] AI made self-hosting fun again",
-      "[176pts] US Air Force's cloud computing platform hacked",
-      "[256pts] Claude sabotaging ML research tasks?",
-      "[396pts] Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-      "[126pts] An introduction to uncertainty in machine learning",
-      "[87pts] AI on brink of making online security useless, mathematicians fear"
-    ],
-    "github": [
-      "\u2b50266,588 NousResearch/hermes-agent \u2014 The agent that grows with you",
-      "\u2b50211,482 firecrawl/firecrawl \u2014 Knowledge infrastructure to make your agents smarter. Search, scrape and access ",
-      "\u2b50188,210 Significant-Gravitas/AutoGPT \u2014 AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our",
-      "\u2b50178,685 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
-      "\u2b50162,018 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
-    ]
-  },
-  {
     "date": "2026-11-28",
     "google": [],
     "reddit": [],
@@ -143,6 +122,25 @@
       "\u2b50188,278 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
       "\u2b50179,259 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
       "\u2b50162,421 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "google": [],
+    "reddit": [],
+    "hackernews": [
+      "[741pts] My OpenAI Dot made a discovery without me asking",
+      "[959pts] Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "[214pts] Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "[635pts] Intellectual Debt After Generative AI",
+      "[234pts] OpenAI's matrix multiplication paper solved a harder problem in computer science"
+    ],
+    "github": [
+      "\u2b50268,495 NousResearch/hermes-agent \u2014 The agent that grows with you",
+      "\u2b50217,090 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
+      "\u2b50188,289 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
+      "\u2b50179,319 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
+      "\u2b50162,458 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
     ]
   }
 ]
