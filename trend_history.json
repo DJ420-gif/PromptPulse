@@ -1,25 +1,5 @@
 [
   {
-    "date": "2026-11-28",
-    "google": [],
-    "reddit": [],
-    "hackernews": [
-      "[334pts] Claude Code sabotage: preliminary benchmarking",
-      "[90pts] GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "[222pts] Loom seamlessly combines weaving, knitting and braiding",
-      "[510pts] Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "[490pts] GPT 6.2 Astra Solves a Historical Mystery",
-      "[115pts] Build your own amp modeler: $78 DIY pedal kit from TONE3000"
-    ],
-    "github": [
-      "\u2b50266,703 NousResearch/hermes-agent \u2014 The agent that grows with you",
-      "\u2b50212,075 firecrawl/firecrawl \u2014 Knowledge infrastructure to make your agents smarter. Search, scrape and access ",
-      "\u2b50188,207 Significant-Gravitas/AutoGPT \u2014 AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our",
-      "\u2b50178,754 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
-      "\u2b50162,047 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
-    ]
-  },
-  {
     "date": "2026-11-29",
     "google": [],
     "reddit": [],
@@ -141,6 +121,28 @@
       "\u2b50188,289 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
       "\u2b50179,319 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
       "\u2b50162,458 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "google": [],
+    "reddit": [],
+    "hackernews": [
+      "[210pts] Local models are good enough now",
+      "[171pts] LLM UI Smells and How to Avoid Them",
+      "[1189pts] Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "[327pts] MAI Transcribe 2.5: The new frontier of speech recognition",
+      "[260pts] Gaia unveils two-billion-star map of our galaxy and beyond",
+      "[279pts] I gave Claude a $100 drone and some instructions",
+      "[163pts] Stanford Lecture: Dr. Don Knuth \u2013 Claude and the Art of Computer Programming",
+      "[458pts] Mistral Vibe: The coding agent for chonky codebases"
+    ],
+    "github": [
+      "\u2b50268,712 NousResearch/hermes-agent \u2014 The agent that grows with you",
+      "\u2b50217,479 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
+      "\u2b50188,306 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
+      "\u2b50179,356 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
+      "\u2b50162,513 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
     ]
   }
 ]
