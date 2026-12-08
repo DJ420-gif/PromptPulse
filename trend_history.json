@@ -1,24 +1,5 @@
 [
   {
-    "date": "2026-11-30",
-    "google": [],
-    "reddit": [],
-    "hackernews": [
-      "[154pts] Cryptanalytic result from Anthropic: paper title leaked",
-      "[408pts] I built an LLM where Gemini 4 wrote the initial weights as code",
-      "[89pts] No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
-      "[162pts] AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
-      "[502pts] Claude and I found a dwarf planet candidate"
-    ],
-    "github": [
-      "\u2b50267,244 NousResearch/hermes-agent \u2014 The agent that grows with you",
-      "\u2b50213,630 firecrawl/firecrawl \u2014 Knowledge infrastructure to make your agents smarter. Search, scrape and access ",
-      "\u2b50188,232 Significant-Gravitas/AutoGPT \u2014 AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our",
-      "\u2b50178,957 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
-      "\u2b50162,170 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
-    ]
-  },
-  {
     "date": "2026-12-02",
     "google": [],
     "reddit": [],
@@ -139,6 +120,26 @@
       "\u2b50188,336 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
       "\u2b50179,424 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
       "\u2b50162,590 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "google": [],
+    "reddit": [],
+    "hackernews": [
+      "[295pts] Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "[375pts] On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+      "[91pts] State of AI 2026 by OpenRouter",
+      "[104pts] Local LLM Development is here?",
+      "[650pts] Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "[117pts] Anthropic makes first payment in record \u00a31.1B settlement"
+    ],
+    "github": [
+      "\u2b50269,268 NousResearch/hermes-agent \u2014 The agent that grows with you",
+      "\u2b50218,305 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
+      "\u2b50188,367 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
+      "\u2b50179,542 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
+      "\u2b50162,657 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
     ]
   }
 ]
