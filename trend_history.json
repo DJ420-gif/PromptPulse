@@ -1,27 +1,5 @@
 [
   {
-    "date": "2026-12-02",
-    "google": [],
-    "reddit": [],
-    "hackernews": [
-      "[1114pts] Amazon Ergo: A fast, cost-effective open-weights model",
-      "[117pts] Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-      "[91pts] Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
-      "[90pts] Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
-      "[349pts] Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "[130pts] TCP/IP over the air with LinHT",
-      "[612pts] Michael Caine has died",
-      "[209pts] Cause of FAA systems failure that grounded flights identified, L3Harris says"
-    ],
-    "github": [
-      "\u2b50267,556 NousResearch/hermes-agent \u2014 The agent that grows with you",
-      "\u2b50214,641 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
-      "\u2b50188,250 Significant-Gravitas/AutoGPT \u2014 AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our",
-      "\u2b50179,059 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
-      "\u2b50162,260 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
-    ]
-  },
-  {
     "date": "2026-12-03",
     "google": [],
     "reddit": [],
@@ -140,6 +118,26 @@
       "\u2b50188,367 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
       "\u2b50179,542 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
       "\u2b50162,657 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "google": [],
+    "reddit": [],
+    "hackernews": [
+      "[420pts] Theta \u2013 A foundation model trained on neural network weights directly",
+      "[229pts] Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+      "[184pts] Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "[180pts] France bill would jail Monero and crypto-mixer users for five years",
+      "[189pts] Anthropic tries to block Claude from being used to crack security systems",
+      "[484pts] Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad"
+    ],
+    "github": [
+      "\u2b50269,646 NousResearch/hermes-agent \u2014 The agent that grows with you",
+      "\u2b50218,668 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
+      "\u2b50188,389 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
+      "\u2b50179,688 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
+      "\u2b50162,740 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
     ]
   }
 ]
