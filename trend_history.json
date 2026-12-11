@@ -1,31 +1,5 @@
 [
   {
-    "date": "2026-12-04",
-    "google": [],
-    "reddit": [],
-    "hackernews": [
-      "[184pts] An OS with no threads: The Actor Model",
-      "[193pts] Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "[748pts] How far behind are open-weight models?",
-      "[980pts] Rex is now available to everyone",
-      "[371pts] Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "[739pts] I quit big tech to build with AI",
-      "[295pts] Intellectual Debt After Generative AI",
-      "[476pts] Post-quantum key exchange in Tailscale v1.106",
-      "[105pts] Plain Text Accounting",
-      "[539pts] MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "[936pts] Prelude 9B open European model",
-      "[261pts] Man hooks up his 1994 Jeep Cherokee to ChatGPT"
-    ],
-    "github": [
-      "\u2b50268,265 NousResearch/hermes-agent \u2014 The agent that grows with you",
-      "\u2b50216,732 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
-      "\u2b50188,278 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
-      "\u2b50179,259 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
-      "\u2b50162,421 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
-    ]
-  },
-  {
     "date": "2026-12-05",
     "google": [],
     "reddit": [],
@@ -136,6 +110,28 @@
       "\u2b50188,428 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
       "\u2b50179,790 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
       "\u2b50162,795 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "google": [],
+    "reddit": [],
+    "hackernews": [
+      "[978pts] GPT-6.3 Astra",
+      "[847pts] OpenFace \u2013 A permanent archive for open-source AI models",
+      "[155pts] GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "[167pts] Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "[457pts] DeepSeek weighs $250B IPO, filing by February",
+      "[1758pts] Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "[90pts] Ask HN: Technical books for learning AI?",
+      "[297pts] Claude suspected I was removing DRM from Kindle books I own and shut itself down"
+    ],
+    "github": [
+      "\u2b50270,698 NousResearch/hermes-agent \u2014 The agent that grows with you",
+      "\u2b50219,464 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
+      "\u2b50188,460 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
+      "\u2b50179,857 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
+      "\u2b50162,867 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
     ]
   }
 ]
