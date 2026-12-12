@@ -1,24 +1,5 @@
 [
   {
-    "date": "2026-12-05",
-    "google": [],
-    "reddit": [],
-    "hackernews": [
-      "[741pts] My OpenAI Dot made a discovery without me asking",
-      "[959pts] Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "[214pts] Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-      "[635pts] Intellectual Debt After Generative AI",
-      "[234pts] OpenAI's matrix multiplication paper solved a harder problem in computer science"
-    ],
-    "github": [
-      "\u2b50268,495 NousResearch/hermes-agent \u2014 The agent that grows with you",
-      "\u2b50217,090 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
-      "\u2b50188,289 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
-      "\u2b50179,319 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
-      "\u2b50162,458 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
-    ]
-  },
-  {
     "date": "2026-12-06",
     "google": [],
     "reddit": [],
@@ -132,6 +113,21 @@
       "\u2b50188,460 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
       "\u2b50179,857 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
       "\u2b50162,867 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "google": [],
+    "reddit": [],
+    "hackernews": [
+      "[684pts] Search smuggling: AI rigs its research to prove its point"
+    ],
+    "github": [
+      "\u2b50271,103 NousResearch/hermes-agent \u2014 The agent that grows with you",
+      "\u2b50219,757 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
+      "\u2b50188,476 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
+      "\u2b50179,909 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
+      "\u2b50162,918 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
     ]
   }
 ]
