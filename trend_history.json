@@ -1,27 +1,5 @@
 [
   {
-    "date": "2026-12-06",
-    "google": [],
-    "reddit": [],
-    "hackernews": [
-      "[210pts] Local models are good enough now",
-      "[171pts] LLM UI Smells and How to Avoid Them",
-      "[1189pts] Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "[327pts] MAI Transcribe 2.5: The new frontier of speech recognition",
-      "[260pts] Gaia unveils two-billion-star map of our galaxy and beyond",
-      "[279pts] I gave Claude a $100 drone and some instructions",
-      "[163pts] Stanford Lecture: Dr. Don Knuth \u2013 Claude and the Art of Computer Programming",
-      "[458pts] Mistral Vibe: The coding agent for chonky codebases"
-    ],
-    "github": [
-      "\u2b50268,712 NousResearch/hermes-agent \u2014 The agent that grows with you",
-      "\u2b50217,479 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
-      "\u2b50188,306 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
-      "\u2b50179,356 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
-      "\u2b50162,513 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
-    ]
-  },
-  {
     "date": "2026-12-07",
     "google": [],
     "reddit": [],
@@ -128,6 +106,23 @@
       "\u2b50188,476 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
       "\u2b50179,909 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
       "\u2b50162,918 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "google": [],
+    "reddit": [],
+    "hackernews": [
+      "[240pts] AI is writing the equivalent of the public internet every 15 days",
+      "[239pts] AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "[208pts] Deterministic BitTorrent Infohashes for Open-Weight Models"
+    ],
+    "github": [
+      "\u2b50271,618 NousResearch/hermes-agent \u2014 The agent that grows with you",
+      "\u2b50220,050 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
+      "\u2b50188,497 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
+      "\u2b50179,967 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
+      "\u2b50162,989 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
     ]
   }
 ]
