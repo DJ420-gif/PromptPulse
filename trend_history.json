@@ -1,25 +1,5 @@
 [
   {
-    "date": "2026-12-08",
-    "google": [],
-    "reddit": [],
-    "hackernews": [
-      "[295pts] Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-      "[375pts] On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
-      "[91pts] State of AI 2026 by OpenRouter",
-      "[104pts] Local LLM Development is here?",
-      "[650pts] Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
-      "[117pts] Anthropic makes first payment in record \u00a31.1B settlement"
-    ],
-    "github": [
-      "\u2b50269,268 NousResearch/hermes-agent \u2014 The agent that grows with you",
-      "\u2b50218,305 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
-      "\u2b50188,367 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
-      "\u2b50179,542 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
-      "\u2b50162,657 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
-    ]
-  },
-  {
     "date": "2026-12-09",
     "google": [],
     "reddit": [],
@@ -127,6 +107,25 @@
       "\u2b50188,521 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
       "\u2b50180,048 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
       "\u2b50163,080 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "google": [],
+    "reddit": [],
+    "hackernews": [
+      "[215pts] Gemini Decision 2",
+      "[84pts] AI was cheap until we couldn't work without it",
+      "[341pts] Go Contributions in the LLM Era",
+      "[170pts] The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "[170pts] Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island"
+    ],
+    "github": [
+      "\u2b50273,069 NousResearch/hermes-agent \u2014 The agent that grows with you",
+      "\u2b50220,780 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
+      "\u2b50188,531 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
+      "\u2b50180,108 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
+      "\u2b50163,129 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
     ]
   }
 ]
