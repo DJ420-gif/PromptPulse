@@ -1,25 +1,5 @@
 [
   {
-    "date": "2026-12-09",
-    "google": [],
-    "reddit": [],
-    "hackernews": [
-      "[420pts] Theta \u2013 A foundation model trained on neural network weights directly",
-      "[229pts] Anthropic CEO Approved Torrenting Pirated Books for AI Training",
-      "[184pts] Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "[180pts] France bill would jail Monero and crypto-mixer users for five years",
-      "[189pts] Anthropic tries to block Claude from being used to crack security systems",
-      "[484pts] Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad"
-    ],
-    "github": [
-      "\u2b50269,646 NousResearch/hermes-agent \u2014 The agent that grows with you",
-      "\u2b50218,668 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
-      "\u2b50188,389 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
-      "\u2b50179,688 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
-      "\u2b50162,740 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
-    ]
-  },
-  {
     "date": "2026-12-10",
     "google": [],
     "reddit": [],
@@ -126,6 +106,26 @@
       "\u2b50188,531 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
       "\u2b50180,108 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
       "\u2b50163,129 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "google": [],
+    "reddit": [],
+    "hackernews": [
+      "[267pts] Gemini Titanium",
+      "[119pts] Allstate has been attacked almost continuously by AI tools",
+      "[153pts] Opensky \u2013 Open-source alternative to OpenAI Skydive",
+      "[212pts] Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "[418pts] AI attack tools are making margin calls on tech debt",
+      "[564pts] Gemini Decision 2"
+    ],
+    "github": [
+      "\u2b50273,465 NousResearch/hermes-agent \u2014 The agent that grows with you",
+      "\u2b50221,020 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
+      "\u2b50188,542 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
+      "\u2b50180,149 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
+      "\u2b50163,161 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
     ]
   }
 ]
