@@ -1,27 +1,5 @@
 [
   {
-    "date": "2026-12-11",
-    "google": [],
-    "reddit": [],
-    "hackernews": [
-      "[978pts] GPT-6.3 Astra",
-      "[847pts] OpenFace \u2013 A permanent archive for open-source AI models",
-      "[155pts] GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "[167pts] Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "[457pts] DeepSeek weighs $250B IPO, filing by February",
-      "[1758pts] Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "[90pts] Ask HN: Technical books for learning AI?",
-      "[297pts] Claude suspected I was removing DRM from Kindle books I own and shut itself down"
-    ],
-    "github": [
-      "\u2b50270,698 NousResearch/hermes-agent \u2014 The agent that grows with you",
-      "\u2b50219,464 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
-      "\u2b50188,460 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
-      "\u2b50179,857 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
-      "\u2b50162,867 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
-    ]
-  },
-  {
     "date": "2026-12-12",
     "google": [],
     "reddit": [],
@@ -130,6 +108,29 @@
       "\u2b50188,567 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
       "\u2b50180,198 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
       "\u2b50163,227 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "google": [],
+    "reddit": [],
+    "hackernews": [
+      "[181pts] Lies, Damned Lies, and AI Benchmarks",
+      "[1477pts] Mistral 5 Nano and Flash",
+      "[166pts] Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "[364pts] Gmail \"Send as\" for third-party accounts is staying",
+      "[509pts] 1Password autofill leaked name, email and partial card numbers",
+      "[85pts] Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "[259pts] Pangram Bounty Claimed",
+      "[624pts] Claude Conjectures",
+      "[732pts] Ask HN: Google disabled my company's billing mail out of the blue"
+    ],
+    "github": [
+      "\u2b50274,115 NousResearch/hermes-agent \u2014 The agent that grows with you",
+      "\u2b50221,599 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
+      "\u2b50188,601 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
+      "\u2b50180,292 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
+      "\u2b50163,278 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
     ]
   }
 ]
