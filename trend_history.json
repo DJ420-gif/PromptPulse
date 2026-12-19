@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-12-12",
-    "google": [],
-    "reddit": [],
-    "hackernews": [
-      "[684pts] Search smuggling: AI rigs its research to prove its point"
-    ],
-    "github": [
-      "\u2b50271,103 NousResearch/hermes-agent \u2014 The agent that grows with you",
-      "\u2b50219,757 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
-      "\u2b50188,476 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
-      "\u2b50179,909 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
-      "\u2b50162,918 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
-    ]
-  },
-  {
     "date": "2026-12-13",
     "google": [],
     "reddit": [],
@@ -131,6 +116,28 @@
       "\u2b50188,601 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
       "\u2b50180,292 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
       "\u2b50163,278 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "google": [],
+    "reddit": [],
+    "hackernews": [
+      "[335pts] Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "[732pts] Gemini Helium",
+      "[293pts] Ask HN: How can one help improve open models?",
+      "[702pts] Anthropic's Rattle Language",
+      "[331pts] Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "[575pts] Expanding our safeguards on AI research",
+      "[496pts] Three bugs in Anthropic's verified Rattle parser",
+      "[447pts] GPT\u2011Live\u20111.2 with full-duplex video"
+    ],
+    "github": [
+      "\u2b50274,414 NousResearch/hermes-agent \u2014 The agent that grows with you",
+      "\u2b50221,860 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
+      "\u2b50188,615 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
+      "\u2b50180,355 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
+      "\u2b50163,335 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
     ]
   }
 ]
