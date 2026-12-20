@@ -1,22 +1,5 @@
 [
   {
-    "date": "2026-12-13",
-    "google": [],
-    "reddit": [],
-    "hackernews": [
-      "[240pts] AI is writing the equivalent of the public internet every 15 days",
-      "[239pts] AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "[208pts] Deterministic BitTorrent Infohashes for Open-Weight Models"
-    ],
-    "github": [
-      "\u2b50271,618 NousResearch/hermes-agent \u2014 The agent that grows with you",
-      "\u2b50220,050 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
-      "\u2b50188,497 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
-      "\u2b50179,967 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
-      "\u2b50162,989 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
-    ]
-  },
-  {
     "date": "2026-12-15",
     "google": [],
     "reddit": [],
@@ -138,6 +121,27 @@
       "\u2b50188,615 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
       "\u2b50180,355 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
       "\u2b50163,335 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "google": [],
+    "reddit": [],
+    "hackernews": [
+      "[101pts] The reconstructed Simula 1986 standard is now available",
+      "[827pts] Don't pay Claude API rates",
+      "[307pts] City Wikis could make the internet kinda fun again",
+      "[2554pts] Anthropic is becoming one of the greatest threats to scientific freedom",
+      "[115pts] Mateo Fl\u00f3rez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "[1971pts] MIT + NO CLAUDE License (MITNC-1.0)",
+      "[344pts] Claudnt: A chatbot that refuses every request"
+    ],
+    "github": [
+      "\u2b50274,722 NousResearch/hermes-agent \u2014 The agent that grows with you",
+      "\u2b50222,162 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
+      "\u2b50188,637 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
+      "\u2b50180,410 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
+      "\u2b50163,384 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
     ]
   }
 ]
