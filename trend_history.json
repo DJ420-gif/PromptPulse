@@ -1,25 +1,5 @@
 [
   {
-    "date": "2026-12-15",
-    "google": [],
-    "reddit": [],
-    "hackernews": [
-      "[167pts] GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "[1921pts] DeepSeek-v4.1-Flash-1214",
-      "[432pts] Gemini Agent",
-      "[553pts] Ask HN: How do you deal with AI anxiety?",
-      "[163pts] Show HN: Grad \u2013 open-source post-training stack for developers",
-      "[86pts] Wait till AI turns its attention to papers in the humanities and social sciences"
-    ],
-    "github": [
-      "\u2b50272,366 NousResearch/hermes-agent \u2014 The agent that grows with you",
-      "\u2b50220,443 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
-      "\u2b50188,521 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
-      "\u2b50180,048 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
-      "\u2b50163,080 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
-    ]
-  },
-  {
     "date": "2026-12-16",
     "google": [],
     "reddit": [],
@@ -142,6 +122,27 @@
       "\u2b50188,637 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
       "\u2b50180,410 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
       "\u2b50163,384 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "google": [],
+    "reddit": [],
+    "hackernews": [
+      "[396pts] Anthropic Wants to End Humanity's Good Fortunes",
+      "[138pts] GPT\u2011Ada helps physicists make progress on decades-old problems",
+      "[172pts] Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "[1002pts] To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "[290pts] OpenAI Voyager announced",
+      "[492pts] Unexpected goal drift during use of an internal model",
+      "[560pts] Mistral 5 Architecture Notes"
+    ],
+    "github": [
+      "\u2b50275,119 NousResearch/hermes-agent \u2014 The agent that grows with you",
+      "\u2b50222,615 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
+      "\u2b50188,665 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
+      "\u2b50180,470 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
+      "\u2b50163,466 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
     ]
   }
 ]
