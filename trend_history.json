@@ -1,25 +1,5 @@
 [
   {
-    "date": "2026-12-16",
-    "google": [],
-    "reddit": [],
-    "hackernews": [
-      "[267pts] Gemini Titanium",
-      "[119pts] Allstate has been attacked almost continuously by AI tools",
-      "[153pts] Opensky \u2013 Open-source alternative to OpenAI Skydive",
-      "[212pts] Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "[418pts] AI attack tools are making margin calls on tech debt",
-      "[564pts] Gemini Decision 2"
-    ],
-    "github": [
-      "\u2b50273,465 NousResearch/hermes-agent \u2014 The agent that grows with you",
-      "\u2b50221,020 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
-      "\u2b50188,542 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
-      "\u2b50180,149 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
-      "\u2b50163,161 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
-    ]
-  },
-  {
     "date": "2026-12-17",
     "google": [],
     "reddit": [],
@@ -146,6 +126,26 @@
       "\u2b50188,673 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
       "\u2b50180,551 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
       "\u2b50163,539 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "google": [],
+    "reddit": [],
+    "hackernews": [
+      "[884pts] Tell HN: Claude Is Stopping My Everything",
+      "[271pts] Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "[659pts] Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "[383pts] Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "[85pts] Targeted model compression leads to compute multipliers",
+      "[1533pts] Mistral Discovery: Frontier AI in the hands of scientists"
+    ],
+    "github": [
+      "\u2b50275,647 NousResearch/hermes-agent \u2014 The agent that grows with you",
+      "\u2b50223,326 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
+      "\u2b50188,687 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
+      "\u2b50180,667 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
+      "\u2b50163,591 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
     ]
   }
 ]
