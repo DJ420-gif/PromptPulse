@@ -1,28 +1,5 @@
 [
   {
-    "date": "2026-12-18",
-    "google": [],
-    "reddit": [],
-    "hackernews": [
-      "[181pts] Lies, Damned Lies, and AI Benchmarks",
-      "[1477pts] Mistral 5 Nano and Flash",
-      "[166pts] Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "[364pts] Gmail \"Send as\" for third-party accounts is staying",
-      "[509pts] 1Password autofill leaked name, email and partial card numbers",
-      "[85pts] Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "[259pts] Pangram Bounty Claimed",
-      "[624pts] Claude Conjectures",
-      "[732pts] Ask HN: Google disabled my company's billing mail out of the blue"
-    ],
-    "github": [
-      "\u2b50274,115 NousResearch/hermes-agent \u2014 The agent that grows with you",
-      "\u2b50221,599 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
-      "\u2b50188,601 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
-      "\u2b50180,292 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
-      "\u2b50163,278 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
-    ]
-  },
-  {
     "date": "2026-12-19",
     "google": [],
     "reddit": [],
@@ -145,6 +122,24 @@
       "\u2b50188,709 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
       "\u2b50180,839 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
       "\u2b50163,652 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "google": [],
+    "reddit": [],
+    "hackernews": [
+      "[1742pts] Open-source AI backers are organizing for a Washington fight",
+      "[1247pts] Getting Started with Open Models",
+      "[385pts] A full 0-click AirDrop chain from a TLS bug",
+      "[209pts] The IBM mainframe: How it runs and why it survives (2023)"
+    ],
+    "github": [
+      "\u2b50276,134 NousResearch/hermes-agent \u2014 The agent that grows with you",
+      "\u2b50223,901 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
+      "\u2b50188,723 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
+      "\u2b50181,479 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
+      "\u2b50163,705 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
     ]
   }
 ]
