@@ -1,27 +1,5 @@
 [
   {
-    "date": "2026-12-19",
-    "google": [],
-    "reddit": [],
-    "hackernews": [
-      "[335pts] Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "[732pts] Gemini Helium",
-      "[293pts] Ask HN: How can one help improve open models?",
-      "[702pts] Anthropic's Rattle Language",
-      "[331pts] Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "[575pts] Expanding our safeguards on AI research",
-      "[496pts] Three bugs in Anthropic's verified Rattle parser",
-      "[447pts] GPT\u2011Live\u20111.2 with full-duplex video"
-    ],
-    "github": [
-      "\u2b50274,414 NousResearch/hermes-agent \u2014 The agent that grows with you",
-      "\u2b50221,860 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
-      "\u2b50188,615 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
-      "\u2b50180,355 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
-      "\u2b50163,335 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
-    ]
-  },
-  {
     "date": "2026-12-20",
     "google": [],
     "reddit": [],
@@ -140,6 +118,25 @@
       "\u2b50188,723 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
       "\u2b50181,479 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
       "\u2b50163,705 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "google": [],
+    "reddit": [],
+    "hackernews": [
+      "[194pts] Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "[693pts] The Grug Brained Developer (2022)",
+      "[105pts] Abandonment of safe medical advice by LLMs under patient resistance",
+      "[1971pts] Open-source AI backers are organizing for a Washington fight",
+      "[332pts] Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
+    ],
+    "github": [
+      "\u2b50276,355 NousResearch/hermes-agent \u2014 The agent that grows with you",
+      "\u2b50224,186 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
+      "\u2b50188,736 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
+      "\u2b50181,574 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
+      "\u2b50163,735 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
     ]
   }
 ]
