@@ -1,27 +1,5 @@
 [
   {
-    "date": "2026-12-22",
-    "google": [],
-    "reddit": [],
-    "hackernews": [
-      "[1158pts] Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
-      "[756pts] Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "[925pts] DeepSeek prices may be causing Anthropic to influence government regulations",
-      "[812pts] I'm canceling my Anthropic Max subscription",
-      "[722pts] Ask HN: Where did you move to from Claude Code",
-      "[590pts] Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "[855pts] Upload your agent logs to accelerate open-source LLM research",
-      "[659pts] Anthropic and Opus 5.6 safeguards block researching your own family tree"
-    ],
-    "github": [
-      "\u2b50275,397 NousResearch/hermes-agent \u2014 The agent that grows with you",
-      "\u2b50222,946 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
-      "\u2b50188,673 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
-      "\u2b50180,551 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
-      "\u2b50163,539 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
-    ]
-  },
-  {
     "date": "2026-12-23",
     "google": [],
     "reddit": [],
@@ -131,5 +109,24 @@
       "\u2b50181,718 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
       "\u2b50163,873 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "google": [],
+    "reddit": [],
+    "hackernews": [
+      "[343pts] Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "[393pts] Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "[91pts] Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+      "[938pts] Removing a fraud prevention test from Claude",
+      "[326pts] Anthropic removes Claude feature that silently scanned your devices",
+      "[544pts] OpenRouter for Uncensored Models",
+      "[792pts] The Mind of a DeepSeek Engineer",
+      "[544pts] What will enter the public domain in 2027?",
+      "[1919pts] Time to DeClaude",
+      "[1070pts] Check if Claude Desktop's hidden device check ran on your computer",
+      "[940pts] Linux man-pages are no longer maintained due to lack of funding"
+    ],
+    "github": []
   }
 ]
