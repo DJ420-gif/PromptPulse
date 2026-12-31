@@ -1,24 +1,5 @@
 [
   {
-    "date": "2026-12-24",
-    "google": [],
-    "reddit": [],
-    "hackernews": [
-      "[388pts] Jensen Huang says Nvidia will now be a frontier AI model company",
-      "[130pts] New Inkling Interaction Model",
-      "[92pts] A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-      "[464pts] Show HN: Tracking HN sentiment on AI labs and their models",
-      "[549pts] Opus 5.6 passes Opus 5.5 as most condescending model"
-    ],
-    "github": [
-      "\u2b50275,892 NousResearch/hermes-agent \u2014 The agent that grows with you",
-      "\u2b50223,652 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
-      "\u2b50188,709 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
-      "\u2b50180,839 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
-      "\u2b50163,652 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
-    ]
-  },
-  {
     "date": "2026-12-25",
     "google": [],
     "reddit": [],
@@ -125,6 +106,23 @@
       "\u2b50188,830 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
       "\u2b50181,840 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
       "\u2b50163,989 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "google": [],
+    "reddit": [],
+    "hackernews": [
+      "[842pts] Claude Sift Beacon Evidence",
+      "[1238pts] Ladybird is now available for Windows",
+      "[334pts] Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate"
+    ],
+    "github": [
+      "\u2b50278,512 NousResearch/hermes-agent \u2014 The agent that grows with you",
+      "\u2b50227,020 firecrawl/firecrawl \u2014 Firecrawl is the knowledge infrastructure to make your agents smarter. It connec",
+      "\u2b50188,849 Significant-Gravitas/AutoGPT \u2014 AutoGPT gives you a team of AI experts for research, content, sales, and operati",
+      "\u2b50181,882 f/prompts.chat \u2014 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co",
+      "\u2b50164,036 langgenius/dify \u2014 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o"
     ]
   }
 ]
